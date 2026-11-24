@@ -41,7 +41,7 @@
 
 
 --- 
-   
+      
 ### 🚀👨‍💻 About Me 👨‍💻🚀
 - 🎓 **Education:** B.Tech in Electronics & Communication Engineering (SLIET Punjab).
 - 🔬 **Focus Areas:** Data Science, Machine Learning, Deep Learning Pipelines & Database Architecture
